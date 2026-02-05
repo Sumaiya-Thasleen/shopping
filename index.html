@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping</title>
+  <meta name="description" content="Explore our latest fashion collection including casual shirts, t-shirts and stylish jackets at affordable prices.">
+  <meta name="keywords" content="casual shirts, t-shirts, jackets, fashion collection, online shopping">
+  <meta name="author" content="Your Brand">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <i class="fa-solid fa-store"></i>
+      Namshya<span>dhaksh</span>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+      <i class="fa fa-search"></i>
+    </div>
+
+    <div class="actions">
+      <div class="icon-btn">
+       <a href="files/wishlist.html"> <i class="fa-regular fa-heart"></i></a>
+         </div>
+
+      <div class="icon-btn">
+       <a href="files/cart.html"> <i class="fa-solid fa-cart-shopping"></i></a>
+        
+      </div>
+
+      <div class="login">
+        <button class="login-btn" onclick="toggleLogin()">Login <i class="fa fa-caret-down"></i></button>
+        <div class="dropdown" id="loginDropdown">
+           <a href="files/signup.html">Sign Up</a>
+          <a href="files/profile.html">My Profile</a>
+          <a href="files/order.html">Orders</a>
+          <a href="index.html">Logout</a>
+        </div>
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <ul class="nav-links" id="navMenu">
+    <a href="index.html">  <li class="active">Home</li></a>
+      <a href="files/men.html"><li>Men</li></a>
+     <a href="files/women.html"> <li>Women</li></a>
+     <a href="files/electronics.html"> <li>Electronics</li></a>
+     <a href="files/appliances.html"> <li>Home Appliances</li></a>
+    </ul>
+  </nav>
+</header>
+
+
+
+
+
+<!-------------------------------------->
+<section class="seasonal-banner">
+  <div class="banner-content">
+    <h1>Seasonal Offers</h1>
+    <p>Explore the latest fashion trends</p>
+    <a href="#" class="btn">Shop Now</a>
+  </div>
+</section>
+<!------------>
+<section class="categories">
+  <h2 class="categories-title">Categories</h2>
+
+  <div class="categories-grid">
+
+    <div class="category-card">
+      <img src="images/pic3 (1).png" alt="Men Fashion">
+      <span>Men</span>
+    </div>
+
+    <div class="category-card">
+      <img src="images/pic3 (2).png" alt="Women Fashion">
+      <span>Woman</span>
+    </div>
+
+    <div class="category-card">
+      <img src="images/pic3 (3).png" alt="Electronics">
+      <span>Electronics</span>
+    </div>
+
+    <div class="category-card">
+      <img src="images/pic3 (4).png" alt="Home Appliances">
+      <span>Home Appliance</span>
+    </div>
+
+  </div>
+</section>
+<!------------>
+<section class="featured">
+  <h2>Featured Products</h2>
+
+  <div class="product-grid">
+
+    <!-- Card 1 -->
+    <div class="product-card">
+      <span class="wishlist" onclick="toggleWishlist(this)">♡</span>
+      <img src="../images/pic 2 (1).png" alt="Stylish Jacket">
+
+      <div class="product-info">
+        <h3>Stylish Jacket</h3>
+        <p class="price">₹800</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="product-card">
+      <span class="wishlist" onclick="toggleWishlist(this)">♡</span>
+      <img src="../images/pic 2 (2).png" alt="Casual Shirts">
+
+      <div class="product-info">
+        <h3>Casual Shirts</h3>
+        <p class="price">₹600</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="product-card">
+      <span class="wishlist" onclick="toggleWishlist(this)">♡</span>
+      <img src="../images/pic 2 (3).png" alt="Elegant Dresses">
+
+      <div class="product-info">
+        <h3>Elegant Dresses</h3>
+        <p class="price">₹3400</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="product-card">
+      <span class="wishlist" onclick="toggleWishlist(this)">♡</span>
+      <img src="../images/pic 2 (4).png" alt="Stylish Jacket">
+
+      <div class="product-info">
+        <h3>Stylish Jacket</h3>
+        <p class="price">₹800</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Card 5-->
+    <div class="product-card">
+      <span class="wishlist" onclick="toggleWishlist(this)">♡</span>
+      <img src="../images/pic 2 (5).png" alt="Casual Shirts">
+
+      <div class="product-info">
+        <h3>Casual Shirts</h3>
+        <p class="price">₹600</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="product-card">
+      <span class="wishlist" onclick="toggleWishlist(this)">♡</span>
+      <img src="../images/pic 2 (6).png" alt="Elegant Dresses">
+
+      <div class="product-info">
+        <h3>Elegant Dresses</h3>
+        <p class="price">₹3400</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!------------>
+<section class="why-choose">
+  <div class="why-container">
+
+    <!-- Left Image -->
+    <div class="why-image">
+      <img src="images/pic4.png" alt="E-commerce illustration">
+    </div>
+
+    <!-- Right Content -->
+    <div class="why-content">
+      <h2>Why Choose <br> us?</h2>
+
+      <div class="why-grid">
+
+        <div class="why-box">
+          <h3>Extend the website functionality</h3>
+          <p>
+            Our team can integrate any third party API or extension with your
+            Magento eCommerce store to extend Magento store functionality.
+          </p>
+        </div>
+
+        <div class="why-box">
+          <h3>100% customizable website</h3>
+          <p>
+            We design and develop Magento stores which can be customized
+            whenever you want to fit your business needs.
+          </p>
+        </div>
+
+        <div class="why-box">
+          <h3>Flexibility</h3>
+          <p>
+            According to the user, we design and develop Magento websites
+            flexible so that it can be changed according to business needs.
+          </p>
+        </div>
+
+        <div class="why-box">
+          <h3>Simple Administration</h3>
+          <p>
+            In spite of huge web traffic, our developers make sure to keep a
+            balance between smooth website running and server time.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<!------>
+<section class="testimonials">
+  <h2>Too Good to Be True? Our Customers Disagree</h2>
+
+  <div class="testimonial-grid">
+
+    <!-- Card 1 -->
+    <div class="testimonial-card">
+      <img src="images/review1 (1).png" alt="Jessica Taylor">
+      <div class="stars">★★★★★</div>
+      <p>
+        “Very professional, responsive, and easy to work with.
+        The project was completed well ahead of schedule”
+      </p>
+      <h4>Jessica Taylor</h4>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="testimonial-card">
+      <img src="images/review1 (2).png" alt="David Jones">
+      <div class="stars">★★★★☆</div>
+      <p>
+        “Everything was extremely well organized, and the team
+        was cooperative throughout.”
+      </p>
+      <h4>David Jones</h4>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="testimonial-card">
+      <img src="images/review1 (3).png" alt="Diya">
+      <div class="stars">★★★★★</div>
+      <p>
+        “The team’s attention to detail made all the difference.
+        Excellent communication and follow-through.”
+      </p>
+      <h4>Diya</h4>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="testimonial-card">
+      <img src="images/review1 (4).png" alt="Sarah Williams">
+      <div class="stars">★★★★★</div>
+      <p>
+        “Exceptional service! They went above and beyond to meet
+        and exceed all of our expectations.”
+      </p>
+      <h4>Sarah Williams</h4>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="testimonial-card">
+      <img src="images/review1 (5).png" alt="Righana">
+      <div class="stars">★★★★★</div>
+      <p>
+        “Great overall experience! The team was efficient,
+        detail-oriented, and everything ran incredibly smoothly.”
+      </p>
+      <h4>Righana</h4>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="testimonial-card">
+      <img src="images/review1 (6).png" alt="Meghana">
+      <div class="stars">★★★★☆</div>
+      <p>
+        “The service was impressively quick, and the team ensured
+        everything was absolutely perfect.”
+      </p>
+      <h4>Meghana</h4>
+    </div>
+
+  </div>
+</section>
+
+<!---->
+<footer class="footer">
+  <div class="footer-top">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h3>About</h3>
+      <ul>
+        <li><a href="#">Contact us</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Stories</a></li>
+        <li><a href="#">Corporate information</a></li>
+      </ul>
+    </div>
+
+    <!-- Help -->
+    <div class="footer-col">
+      <h3>Help</h3>
+      <ul>
+        <li><a href="#">Payments</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Cancellations</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- Email & Social -->
+    <div class="footer-col center">
+      <h3>Email</h3>
+      <p class="email">Namshyadhaksh@gmail.com</p>
+
+      <h3 class="social-title">Social</h3>
+      <div class="social-icons">
+        <span>f</span>
+        <span>X</span>
+        <span>▶</span>
+        <span>◎</span>
+      </div>
+    </div>
+
+    <!-- Address -->
+    <div class="footer-col address">
+      <h3>Address</h3>
+      <p>
+        123,east street,sd mahal<br>
+        First floor,chennai 0001<br>
+        6352419874
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <p>© 2025 Namshyadhaksh. All rights reserved.</p>
+    <a href="#">Privacy Policy</a>
+  </div>
+</footer>
+
+
+
+<script src="script/navbar.js"></script>
+</body>
+</html>

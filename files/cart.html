@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping</title>
+  <meta name="description" content="Explore our latest fashion collection including casual shirts, t-shirts and stylish jackets at affordable prices.">
+  <meta name="keywords" content="casual shirts, t-shirts, jackets, fashion collection, online shopping">
+  <meta name="author" content="Your Brand">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <i class="fa-solid fa-store"></i>
+      Namshya<span>dhaksh</span>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+      <i class="fa fa-search"></i>
+    </div>
+
+ <div class="actions">
+      <div class="icon-btn">
+       <a href="wishlist.html"> <i class="fa-regular fa-heart"></i></a>
+         </div>
+
+      <div class="icon-btn">
+       <a href="cart.html"> <i class="fa-solid fa-cart-shopping"></i></a>
+        
+      </div>
+
+
+      <div class="login">
+        <button class="login-btn" onclick="toggleLogin()">Login <i class="fa fa-caret-down"></i></button>
+        <div class="dropdown" id="loginDropdown">
+           <a href="signup.html">Sign Up</a>
+          <a href="profile.html">My Profile</a>
+          <a href="order.html">Orders</a>
+          <a href="../index.html">Logout</a>
+        </div>
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <ul class="nav-links" id="navMenu">
+    <a href="../index.html">  <li >Home</li></a>
+      <a href="men.html"><li >Men</li></a>
+     <a href="women.html"> <li >Women</li></a>
+     <a href="electronics.html"> <li >Electronics</li></a>
+     <a href="appliances.html"> <li >Home Appliances</li></a>
+    </ul>
+  </nav>
+</header>
+<!-------------------------------------->
+<div class="cart-container">
+
+  <!-- ITEM 1 -->
+  <div class="cart-item">
+    <img src="../images/pic 2 (3).png" alt="">
+    <div class="item-info">
+      <h3>Gown</h3>
+      <p class="price">₹1800</p>
+    </div>
+
+    <div class="qty-box">
+      <span>-</span>
+      <strong>1</strong>
+      <span>+</span>
+    </div>
+
+    <button class="remove-btn">Remove</button>
+  </div>
+
+  <!-- ITEM 2 -->
+  <div class="cart-item">
+    <img src="../images/pic 2 (1).png" alt="">
+    <div class="item-info">
+      <h3>Stylish Jacket</h3>
+      <p class="price">₹1000</p>
+    </div>
+
+    <div class="qty-box">
+      <span>-</span>
+      <strong>1</strong>
+      <span>+</span>
+    </div>
+
+    <button class="remove-btn">Remove</button>
+  </div>
+
+  <!-- ITEM 3 -->
+  <div class="cart-item">
+    <img src="../images/pic1 (1).png" alt="">
+    <div class="item-info">
+      <h3>Casual Shirt</h3>
+      <p class="price">₹900</p>
+    </div>
+
+    <div class="qty-box">
+      <span>-</span>
+      <strong>1</strong>
+      <span>+</span>
+    </div>
+
+    <button class="remove-btn">Remove</button>
+  </div>
+
+  <!-- TOTAL -->
+  <div class="total-section">
+    <span class="total-text">Total:</span>
+    <span class="total-price">₹3700</span>
+  </div>
+
+<a href="checkout.html">  <button class="checkout-btn">Proceed to Checkout</button></a>
+
+</div>
+
+
+<!-------------------------------------->
+<div id="cart-items"></div>
+<script src="../script/navbar.js"></script>
+</body>
+</html>

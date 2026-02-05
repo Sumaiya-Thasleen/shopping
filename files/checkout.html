@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f5f6f8;
+  padding:40px;
+}
+
+/* HEADER */
+.checkout-header{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.back{
+  font-size:28px;
+  cursor:pointer;
+}
+
+.checkout-title{
+  font-family:'Playfair Display',serif;
+  font-size:36px;
+}
+
+/* CONTAINER */
+.checkout-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+}
+
+.card h3{
+  margin-bottom:20px;
+  font-size:22px;
+}
+
+/* INPUTS */
+.card input{
+  width:100%;
+  padding:14px 16px;
+  margin-bottom:15px;
+  border:none;
+  background:#f3f3f3;
+  border-radius:10px;
+  font-size:16px;
+  outline:none;
+}
+
+/* ORDER SUMMARY */
+.summary{
+  grid-column:1 / -1;
+}
+
+.summary-title{
+  font-family:'Playfair Display',serif;
+  font-size:26px;
+  margin-bottom:20px;
+}
+
+.summary-row{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.price{
+  color:#ff6b5a;
+  font-weight:500;
+}
+
+.divider{
+  height:1px;
+  background:#ddd;
+  margin:20px 0;
+}
+
+.total-row{
+  display:flex;
+  justify-content:space-between;
+  font-size:22px;
+  font-family:'Playfair Display',serif;
+}
+
+.total-price{
+  color:#ff6b5a;
+  font-weight:600;
+}
+
+/* PLACE ORDER */
+.place-order{
+  display:flex;
+  justify-content:flex-end;
+  margin-top:30px;
+}
+
+.place-order button{
+  background:#ff6b5a;
+  color:#fff;
+  border:none;
+  padding:18px 60px;
+  font-size:22px;
+  border-radius:40px;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .checkout-container{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="checkout-header">
+ <div class="back">←</div>
+  <h1 class="checkout-title">Checkout</h1>
+</div>
+
+<!-- CONTENT -->
+<div class="checkout-container">
+
+  <!-- BILLING -->
+  <div class="card">
+    <h3>Billing Information</h3>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email address">
+    <input type="text" placeholder="Phone Number">
+  </div>
+
+  <!-- SHIPPING -->
+  <div class="card">
+    <h3>Shipping Address</h3>
+    <input type="text" placeholder="Address Line 1">
+    <input type="text" placeholder="Address Line 2">
+    <input type="text" placeholder="City, State, ZIP">
+  </div>
+
+  <!-- ORDER SUMMARY -->
+  <div class="card summary">
+    <h2 class="summary-title">Order Summary</h2>
+
+    <div class="summary-row">
+      <span>Elegant Dress x1</span>
+      <span class="price">₹1800</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Stylish Jacket x2</span>
+      <span class="price">₹1000</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Casual Shirt x1</span>
+      <span class="price">₹900</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="total-row">
+      <span>Total</span>
+      <span class="total-price">₹3700</span>
+    </div>
+
+    <div class="place-order">
+      <a href="orderplaced.html"><button>Place Order</button></a>
+    </div>
+  </div>
+
+</div>
+<script src="../script/navbar.js"></script>
+</body>
+</html>
